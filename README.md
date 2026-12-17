@@ -71,14 +71,14 @@ Baixe na aba **[Releases](../../releases/latest)**:
 3. Para que os overlays apareçam sobre o jogo, utilize o AMS2 em **Modo Janela sem Bordas (Borderless Windowed)**.
 
 ### rFactor 2 (rF2)
-- Certifique-se de que o plugin padrão de Shared Memory (`rFactor2SharedMemoryMapPlugin64.dll`) esteja ativo no simulador e utilize o jogo em **Borderless / Janela sem Bordas**.
+- Certifique-se de que o plugin padrão de Shared Memory (`rFactor2SharedMemoryMapPlugin64.dll`) esteja ativo no simulador e utilize o jogo em **Borderless / Janela sem Bordas** com **TopMost** ativado nos overlays.
 
 ---
 
 ## Atalhos Padrão
 
-- **`Ctrl + Alt + E`** — Ativa/desativa o **Modo de Edição** (destrava todos os overlays para arrastar, redimensionar e alinhar com Snap; pressione `Esc` para travar novamente).
+- **`Ctrl + Alt + E`** — Ativa/desativa o **Modo de Edição** (exibe e destrava todos os overlays ativos para arrastar, redimensionar e alinhar com Snap; pressione `Esc` para travar novamente).
 - **`Ctrl + Alt + O`** — Abre o **Gerenciador Rápido** de overlays.
-- **`Ctrl + Alt + H`** — Oculta/exibe rapidamente os overlays ativos.
+- **`Ctrl + Alt + H`** — Oculta/exibe todos os overlays ativos (mesmo os configurados com regras condicionais como *Só na pista*).
 
 *(Todos os atalhos podem ser personalizados ou desativados na aba **Ajustes** do Hub.)*
