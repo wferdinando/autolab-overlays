@@ -61,6 +61,8 @@ Baixe na aba **[Releases](../../releases/latest)**:
 - **`AutoLab-Overlays-Setup-v...-win-x64.exe`** *(Recomendado)* — Instalador completo que cria atalhos no Menu Iniciar e na Área de Trabalho (não exige instalação separada do .NET).
 - **`AutoLab-Overlays-v...-win-x64.zip`** — Versão portátil: basta extrair e executar `AutoLabOverlays.exe`.
 
+> **Aviso do Windows SmartScreen:** por ser um aplicativo independente sem assinatura digital paga (Code Signing), o Windows pode exibir *"O Windows protegeu o computador"* na primeira execução. Basta clicar em **"Mais informações"** e depois em **"Executar assim mesmo"**.
+
 ---
 
 ## Configuração nos Simuladores
