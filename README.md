@@ -1,8 +1,8 @@
-# AutoLab Overlays
+# AutoLab
 
-Overlays leves, modernos e altamente personalizáveis em tempo real para **Automobilista 2 (AMS2)** e **rFactor 2 (rF2)** no Windows (x64).
+Hub completo de **Telemetria, Overlays, Leaderboard, Pista 3D e Engenheiro de Setup** para **Automobilista 2 (AMS2)** e **rFactor 2 (rF2)** no Windows (x64).
 
-> Esta é a edição dedicada exclusivamente aos **Overlays em tempo real** (leve, sem gravação de banco de dados ou telemetria pós-corrida).
+> Instalador único: os recursos disponíveis são liberados automaticamente de acordo com o plano da sua conta Steam (**FREE** / **PRO**).
 
 ![Visão Geral dos Overlays na Pista](images/04-overlays-em-pista.jpg)
 
@@ -13,8 +13,8 @@ Overlays leves, modernos e altamente personalizáveis em tempo real para **Autom
 ### Passo 1 — Instalação (Windows x64)
 
 Baixe na aba **[Releases](../../releases/latest)**:
-- **`AutoLab-Overlays-Setup-v...-win-x64.exe`** *(Recomendado)* — Instalador completo que cria atalhos no Menu Iniciar e na Área de Trabalho (não exige instalação separada do .NET).
-- **`AutoLab-Overlays-v...-win-x64.zip`** — Versão portátil: basta extrair e executar `AutoLabOverlays.exe`.
+- **`AutoLab-Setup-v...-win-x64.exe`** *(Recomendado)* — Instalador completo que cria atalhos no Menu Iniciar e na Área de Trabalho (não exige instalação separada do .NET).
+- **`AutoLab-v...-win-x64.zip`** — Versão portátil: basta extrair e executar `AutoLab.exe`.
 
 > **Aviso do Windows SmartScreen:** por ser um aplicativo independente sem assinatura digital paga (*Code Signing*), o Windows pode exibir *"O Windows protegeu o computador"* na primeira execução. Clique em **"Mais informações"** → **"Executar assim mesmo"**.
 
@@ -37,9 +37,9 @@ Baixe na aba **[Releases](../../releases/latest)**:
 
 ### Passo 3 — Ativar e Personalizar no Hub
 
-Ao abrir o **AutoLab Overlays**, você controla tudo pela tela principal:
+Ao abrir o **AutoLab**, você controla tudo pela tela principal:
 
-![Hub AutoLab Overlays](images/02-hub-visao-geral.jpg)
+![Hub AutoLab](images/02-hub-visao-geral.jpg)
 
 1. **Ativar módulos**: ligue os switches na lista à esquerda (*Pilotagem*, *Radar & Pista* ou *Estratégia*).
 2. **Modo Demo**: ative no topo direito para visualizar e ajustar todos os overlays com dados simulados sem precisar abrir o jogo.
